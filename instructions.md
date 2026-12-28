@@ -11,20 +11,21 @@ Guide for students
 # How to add your work
 
 {: .lede}
-You do not need to know how to code. You will copy a template, fill in the blanks, and save. This page walks you through it.
+You do not need to know how to code. You will make your own copy of the museum, copy a template inside it, fill in the blanks, and send the result to your instructor. This page says what goes in the museum. [Add Your Work to a Class Site]({{ site.baseurl }}/docs/teaching/students) explains the GitHub steps in more detail, and is the place to look if you get stuck on one.
 
 ## Before you start
 
 You need:
 
 1. A free [GitHub](https://github.com) account.
-2. An invitation to this project from your instructor. Accept it by email.
+2. The address of the museum's repository on GitHub, from your instructor.
 3. Your pictures, saved as `.jpg` files under 1 MB each, with names in lowercase and hyphens (`grandmothers-suitcase.jpg`).
 
-## Step 1. Open the editor
+## Step 1. Get your own copy and open the editor
 
-1. Go to the project page on GitHub (your instructor will give you the link).
-2. Press the **`.`** (full stop) key on your keyboard. A code editor opens in your browser.
+1. **Fork the museum's repository and turn on your preview site.** [Get your own copy]({{ site.baseurl }}/docs/teaching/students#step-1-get-your-own-copy) takes you through both. A fork is your own complete copy, so nothing you do in it can disturb the museum or anyone else's work.
+2. Go to your copy on GitHub. The address should show your own username.
+3. Press the **`.`** (period) key on your keyboard. An editor opens in your browser. If the key does nothing, replace `.com` with `.dev` in the address bar and press Enter.
 
 You will see a list of folders on the left. The two you care about are **`objects`** and **`essays`**.
 
@@ -131,11 +132,12 @@ Use `## Heading` for a section heading and `*word*` for italics. Leave a blank l
 ## Step 6. Save and send
 
 1. Click the **Source Control** icon on the left (a branch symbol).
-2. Type a short message, like "Add suitcase object".
-3. Click **Commit & Push**. Choose **Create a new branch** if asked, then name it after yourself.
-4. Tell your instructor. They will review and publish your work.
+2. Look at the list of changed files. Every one should be inside your own folder.
+3. Type a short message, like "Add suitcase object", and click **Commit & Push**.
+4. Wait a minute or two, then look at your page on your preview site. If it is not there, check that you deleted the `published: false` line.
+5. When it is ready, open a pull request, which asks the museum to take in your work. [Hand it in]({{ site.baseurl }}/docs/teaching/students#step-3-hand-it-in) shows how.
 
-The site updates a couple of minutes after your instructor approves it.
+Commit as often as you like before that last step. Nothing reaches the museum until you open the pull request, and your page joins it when your instructor merges.
 
 ## Troubleshooting
 
@@ -148,13 +150,3 @@ The site updates a couple of minutes after your instructor approves it.
 | My block shows as text | Check it starts with `{% raw %}{% include{% endraw %}` and ends with `%}`. |
 
 Still stuck? Ask your instructor and share the page name.
-
-## Editing the museum entrance
-
-In `index.md`, change the `hero` title and introduction at the top. Set
-`spotlight` to an object's folder name. Below the front matter, edit the
-headings and paragraphs as Markdown. The include lines assemble the displays;
-you can move whole section pairs to change their order.
-
-Exhibition pages work the same way: write the introduction in Markdown and
-list object folder names and notes under `objects` in the front matter.

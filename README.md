@@ -17,7 +17,7 @@ A website template for an **online-only museum of historical objects and essays*
 1. Click **Use this template** on GitHub and create a public repository.
 2. In `_config.yml`, set `title` and the `museum:` footer lines. GitHub Pages supplies the site address.
 3. Turn on GitHub Pages in **Settings, Pages**.
-4. Invite students as collaborators and send them the Student Guide page.
+4. Send students the repository's address and the Student Guide page. Each works in a fork and sends you a pull request.
 
 Full details are in `instructors.md`.
 
@@ -49,9 +49,9 @@ _includes/museum/, _includes/essay/
 
 Adding a folder adds it to the grids. Deleting one removes it. Folders starting with `_` are never published.
 
-## Customise
+## Customize
 
-Edit the **THE PALETTE** and **THE FONTS** blocks at the top of `assets/css/themes/museum.css`. Edit the menu in `_data/nav-top.yml` and the home page in `index.md`.
+In `assets/css/themes`, copy `museum.css` as `my-museum.css` and set `theme_css: my-museum` in `_config.yml`. Then edit **THE PALETTE** and **THE FONTS** blocks at the top of your copy. Edit the menu in `_data/nav-top.yml` and the home page in `index.md`.
 
 ## Samples
 
