@@ -29,7 +29,7 @@ tags:
   Everything between the two lines of dashes above is the "label" beside your
   object's picture. Fill in each line after the colon. Delete any line you do
   not know, but keep `title`, `thumbnail`, and `summary`.
-  `published: false` hides the page until your instructor says it is ready.
+  `published: false` hides the page. Delete that line when you want to see the page on your preview site.
   Remove that line (or ask your instructor to) when you are finished.
 
   Everything below is the writing. Replace each paragraph with your own.

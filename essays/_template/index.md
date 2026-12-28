@@ -32,7 +32,7 @@ objects:
   `objects:` lists the objects your essay is about. Use the folder name from
   objects/ for `slug`. A row of those objects appears at the end of your essay.
 
-  `published: false` hides the essay until your instructor says it is ready.
+  `published: false` hides the essay. Delete that line when you want to see the essay on your preview site.
 -->
 
 {: .lede .dropcap}

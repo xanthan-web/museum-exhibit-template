@@ -2,7 +2,7 @@
 title: Instructor Guide
 layout: default
 date: 2026-01-01
-summary: How to set up, customise, and manage the museum with a class.
+summary: How to set up, customize, and manage the museum with a class.
 ---
 
 Guide for instructors
@@ -17,19 +17,20 @@ Everything you need to set up the site, make it yours, and prepare students.
 
 1. On GitHub, click **Use this template**, then **Create a new repository**. Make it public.
 2. Go to **Settings, Pages** and choose **Deploy from a branch**, then select **main** and **/ (root)**. The site appears at `https://USERNAME.github.io/REPOSITORY`.
-3. Add your students under **Settings, Collaborators**.
-4. Open `_config.yml` and change:
+3. Open `_config.yml` and change:
    - `title` and `tagline`: the museum's name.
    - Leave the site address unset; GitHub Pages supplies it.
    - `museum.credit` and `museum.course`: shown in the footer.
 
-Press **`.`** on the repository page to edit in the browser.
+Press **`.`** on the repository page to open the editor in your browser. You will be copying folders, which GitHub's own pages cannot do.
+
+[Run a Class Project]({{ site.baseurl }}/docs/teaching/) covers what is the same for every class site: privacy, planning the weeks, and reviewing work. This page covers the museum.
 
 ## 2. Make it yours
 
 | To change | Edit |
 |---|---|
-| Colours | `assets/css/themes/museum.css`, the **THE PALETTE** block at the top |
+| Colors | First make the theme your own: in `assets/css/themes`, copy `museum.css`, name the copy `my-museum.css`, and set `theme_css: my-museum` in `_config.yml`. Keep the word `museum` in the name. Then edit **THE PALETTE** block at the top of your copy. |
 | Fonts | The same file, **THE FONTS** block. Change the Google Fonts link and the two names. |
 | Menu | `_data/nav-top.yml` |
 | Home page | `index.md`. Set `spotlight:` to an object's folder name to change the **Object of the week**. |
@@ -78,6 +79,16 @@ An exhibition is a themed room built from objects students have already added. D
 
 The room's stops, object count and each object's "Seen in" section fill in automatically.
 
+### Editing the museum entrance
+
+In `index.md`, change the `hero` title and introduction at the top. Set
+`spotlight` to an object's folder name. Below the front matter, edit the
+headings and paragraphs as Markdown. The include lines assemble the displays;
+you can move whole section pairs to change their order.
+
+Exhibition pages work the same way: write the introduction in Markdown and
+list object folder names and notes under `objects` in the front matter.
+
 ### Choosing the Object of the Week
 
 Open `index.md`. Change `spotlight:` to an object's folder name and `spotlight-note:` to one sentence about why it is featured. Update it weekly if you like.
@@ -93,7 +104,7 @@ Delete the folders inside `objects`, `essays` and `exhibitions` that do not star
 ## 4. Prepare students
 
 - Share the [Student Guide]({{ site.baseurl }}/instructions) before the first lab.
-- Run a 20-minute demo: copy the template, change the title, commit.
+- Run a 20-minute demo: fork the museum, open the editor, copy the template, change the title, commit.
 - Have each student make a practice edit with `published: false`.
 - Give shared tags in advance (for example, `trade`, `belief`, `daily-life`) so filters stay tidy.
 - Tell students where images may come from. Museum open-access collections are a good source.
@@ -102,7 +113,7 @@ Delete the folders inside `objects`, `essays` and `exhibitions` that do not star
 
 | Week | Activity |
 |---|---|
-| 1 | Accounts, invitation, practice edit |
+| 1 | Accounts, forks and preview sites, practice edit |
 | 2 | Choose objects, collect images and facts |
 | 3 | Draft object pages |
 | 4 | Review and publish objects |
@@ -111,7 +122,9 @@ Delete the folders inside `objects`, `essays` and `exhibitions` that do not star
 
 ## 6. Review work
 
-Students work on their own branch. In GitHub, open their **Pull request**, read the **Files changed** tab, leave comments, and click **Merge** when ready. The site rebuilds in about two minutes.
+Students work in their own forks and send you a pull request when they are ready. On the museum's repository, open the **Pull requests** tab and choose one, read its **Files changed** tab, leave comments, and click **Merge** when it is right. The site rebuilds in about two minutes.
+
+For a small group you trust to keep to their own folders, you can add students under **Settings, Collaborators** instead. They then edit the museum itself, with no fork and no pull request. It is fewer steps, but every commit is published at once and there is no review, so tell them to skip the fork in the Student Guide.
 
 Checklist before merging:
 
