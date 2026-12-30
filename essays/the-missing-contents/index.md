@@ -43,8 +43,8 @@ This is the ordinary asymmetry of material evidence. Ceramics, stone, and glass 
 The [Head of the Buddha]({{ site.baseurl }}/objects/buddha-head) is catalogued as stucco *with traces of paint*, which is a museum's way of saying it was once a coloured object and is now a grey one. Every photograph of it records a state its makers never saw.
 
 {% include essay/figure.html
-  image="/objects/buddha-head/images/buddha-head-back.jpg"
-  alt="The reverse of the stucco head, showing the unfinished back"
+  image-path="/objects/buddha-head/images/buddha-head-back.jpg"
+  alt-text="The reverse of the stucco head, showing the unfinished back"
   caption="The back of the same head. [The Metropolitan Museum of Art](https://www.metmuseum.org/), open access."
   size="wide"
 %}

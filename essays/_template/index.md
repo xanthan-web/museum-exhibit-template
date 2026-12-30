@@ -43,8 +43,8 @@ Open with two or three sentences that tell the reader what this essay is about a
 Write your first section here. Link to an object in the collection like this: [Bowl with Dragons]({{ site.baseurl }}/objects/bowl-with-dragons).
 
 {% include essay/figure.html
-  image="/objects/bowl-with-dragons/images/bowl-with-dragons.jpg"
-  alt="A short description of the picture"
+  image-path="/objects/bowl-with-dragons/images/bowl-with-dragons.jpg"
+  alt-text="A short description of the picture"
   caption="What the picture shows, and where it came from."
   size="wide"
 %}

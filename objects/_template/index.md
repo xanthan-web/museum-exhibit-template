@@ -46,8 +46,8 @@ Tell the reader what they are looking at: what the object is, where and when it 
 Describe what you can actually see: shapes, colours, marks, damage, repairs. Then say what those details tell us.
 
 {% include essay/figure.html
-  image="images/your-second-picture.jpg"
-  alt="A short description of the picture"
+  image-path="images/your-second-picture.jpg"
+  alt-text="A short description of the picture"
   caption="What the picture shows, and where it came from."
   size="normal"
 %}

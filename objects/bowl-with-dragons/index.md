@@ -35,8 +35,8 @@ When several objects in the collection share a motif, say so on each of them and
 {% include essay/look-closer.html
   title="Look closer: the coiled dragons"
   text="Two dragons coil toward the centre of the bowl. Some scholars read the motif as a device against eclipses, an idea that travelled with the shape."
-  image="images/bowl-with-dragons.jpg"
-  alt="The glazed bowl with coiled dragons"
+  image-path="images/bowl-with-dragons.jpg"
+  alt-text="The glazed bowl with coiled dragons"
 %}
 
 ## Why this object is in the collection

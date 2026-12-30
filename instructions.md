@@ -91,8 +91,8 @@ You can copy these blocks into your writing. Change only the words inside the qu
 
 ```
 {% raw %}{% include essay/figure.html
-  image="images/suitcase.jpg"
-  alt="Describe the picture"
+  image-path="images/suitcase.jpg"
+  alt-text="Describe the picture"
   caption="What it shows and where it came from."
   size="wide"
 %}{% endraw %}
