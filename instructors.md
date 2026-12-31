@@ -38,7 +38,7 @@ Press **`.`** on the repository page to open the editor in your browser. You wil
 | Guided routes | `_data/routes.yml`: each route has a title, minutes, description and a list of object folder names. |
 | Timeline and filters | Automatic. They use each object's `year` and `region`. Eras: before 500 BCE, 500 BCE to 500 CE, 500 to 1500 CE, after 1500 CE. |
 | About page | `about.md` |
-| Footer | `_includes/layout/footer.html` |
+| Footer | `museum.credit` and `museum.course` in `_config.yml` |
 
 Palette changes apply everywhere. Keep text and background contrast high so pages stay readable.
 
@@ -99,14 +99,14 @@ These are automatic. Each object needs `year` (a number, negative for BCE) and `
 
 ## 3. Clear the samples
 
-Delete the folders inside `objects`, `essays` and `exhibitions` that do not start with `_`, clear `_data/routes.yml`, and set `spotlight:` on `index.md` to one of your own objects. Keep `_template` folders. Students copy them. Plan rooms after students have added their objects: a room is a curated path through them.
+Delete the folders inside `objects`, `essays` and `exhibitions` that do not start with `_`, clear `_data/routes.yml`, and set `spotlight:` on `index.md` to one of your own objects. Keep the `_template` folders, because students copy them. The essay and exhibition templates borrow the sample objects `bowl-with-dragons` and `buddha-head` and the sample essay `borrowed-forms`, so first change those names in both templates to ones of your own, or keep the three samples until you have some. Plan rooms after students have added their objects: a room is a curated path through them.
 
 ## 4. Prepare students
 
 - Share the [Student Guide]({{ site.baseurl }}/instructions) before the first lab.
 - Run a 20-minute demo: fork the museum, open the editor, copy the template, change the title, commit.
 - Have each student make a practice edit with `published: false`.
-- Give shared tags in advance (for example, `trade`, `belief`, `daily-life`) so filters stay tidy.
+- Give shared tags in advance (for example, `trade`, `belief`, `daily-life`) so the [Tags page]({{ site.baseurl }}/tags) groups them well.
 - Tell students where images may come from. Museum open-access collections are a good source.
 
 ## 5. Suggested timeline
