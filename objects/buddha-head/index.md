@@ -33,8 +33,8 @@ Open with what a reader needs before the argument starts: what the thing is, whe
 Describe what you can actually see, then what it implies. Wavy hair, heavy lids, and a naturalistic mouth belong to a Mediterranean tradition of carving. The subject, a Buddha, does not.
 
 {% include essay/figure.html
-  image="images/buddha-head-back.jpg"
-  alt="The reverse of the stucco head, showing that the back is unfinished"
+  image-path="images/buddha-head-back.jpg"
+  alt-text="The reverse of the stucco head, showing that the back is unfinished"
   caption="The back of the same head, left unfinished. [The Metropolitan Museum of Art](https://www.metmuseum.org/), open access."
   size="small"
 %}

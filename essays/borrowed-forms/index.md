@@ -31,8 +31,8 @@ Two objects in this collection were made by people who had learned a shape from 
 The [Head of the Buddha]({{ site.baseurl }}/objects/buddha-head) is a South Asian subject rendered by hands trained in a Mediterranean tradition: the wavy hair, the heavy lids, the naturalism of the mouth. The sculptors of Gandhara had inherited Greek workshop practice from the Hellenistic kingdoms that preceded them, and they applied it to a figure those workshops had never had reason to depict.
 
 {% include essay/figure.html
-  image="/objects/buddha-head/images/buddha-head-front.jpg"
-  alt="Stucco head of the Buddha with wavy hair and downcast eyes"
+  image-path="/objects/buddha-head/images/buddha-head-front.jpg"
+  alt-text="Stucco head of the Buddha with wavy hair and downcast eyes"
   caption="Head of the Buddha, Gandhara. [The Metropolitan Museum of Art](https://www.metmuseum.org/), open access."
   size="small"
 %}

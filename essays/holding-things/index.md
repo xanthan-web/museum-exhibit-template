@@ -35,8 +35,8 @@ A container is a decision. Someone chose what to keep, how to protect it and how
 The [Ritual Grain Vessel]({{ site.baseurl }}/objects/zhou-ritual-vessel) and the [Maya vessel]({{ site.baseurl }}/objects/maya-double-vessel) were both made for occasions rather than for the kitchen. Their value lay in the ceremony, and the object survives where the contents did not.
 
 {% include essay/figure.html
-  image="/objects/maya-double-vessel/images/maya-double-vessel.jpg"
-  alt="Painted lidded ceramic vessel with two chambers"
+  image-path="/objects/maya-double-vessel/images/maya-double-vessel.jpg"
+  alt-text="Painted lidded ceramic vessel with two chambers"
   caption="Double-chambered Maya vessel. [The Metropolitan Museum of Art](https://www.metmuseum.org/), open access."
   size="wide"
 %}
