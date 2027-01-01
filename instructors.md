@@ -95,7 +95,7 @@ Open `index.md`. Change `spotlight:` to an object's folder name and `spotlight-n
 
 ### Timeline, regions and eras
 
-These are automatic. Each object needs `year` (a number, negative for BCE) and `region` (Africa, Asia, Americas, Europe or Middle East). An object missing `year` will not appear on the timeline, and one missing `region` will not match the region filter. Check these first if an object seems to be missing.
+These are automatic. Each object needs `year` (a number, negative for BCE) and `region` (Africa, Asia, Americas, Europe or Middle East). An object missing `year` is listed last on the timeline, under "Undated", and one missing `region` will not match the region filter. Check these first if an object seems to be missing. The map uses `geo`, which is optional; an object without it is not on the map.
 
 ## 3. Clear the samples
 

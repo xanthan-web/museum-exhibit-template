@@ -4,7 +4,7 @@ layout: object
 author: Your Name
 date: 2026-01-01
 thumbnail: images/mitanni-cylinder-seal.jpg
-image-alt: A small dark stone cylinder beside its clay impression, showing a nude man, griffins, a monkey, a lion and a goat
+alt-text: A small dark stone cylinder beside its clay impression, showing a nude man, griffins, a monkey, a lion and a goat
 image-credit: "[The Metropolitan Museum of Art](https://www.metmuseum.org/), open access (CC0)."
 summary: A tiny stone cylinder that signed documents by rolling. Its crowded scene of heroes and beasts only appears when the seal is pressed into clay.
 maker: Unknown Mitanni engraver

@@ -4,7 +4,7 @@ layout: object
 author: Your Name
 date: 2026-01-01
 thumbnail: images/bowl-with-dragons.jpg
-image-alt: Glazed bowl seen from above, with coiled dragons meeting at the centre
+alt-text: Glazed bowl seen from above, with coiled dragons meeting at the centre
 image-credit: "[The Metropolitan Museum of Art](https://www.metmuseum.org/), open access."
 summary: Coiled dragons meet at the centre of a glazed bowl, in a motif read by some scholars as a device against eclipses.
 maker: Unknown potter

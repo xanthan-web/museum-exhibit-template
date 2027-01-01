@@ -4,7 +4,7 @@ layout: object
 author: Your Name
 date: 2026-01-01
 thumbnail: images/maya-double-vessel.jpg
-image-alt: Painted ceramic vessel made of two joined chambers with a lid
+alt-text: Painted ceramic vessel made of two joined chambers with a lid
 image-credit: "[The Metropolitan Museum of Art](https://www.metmuseum.org/), open access (CC0)."
 summary: Two chambers share one lid in a ceramic that may have held chocolate or offerings, made in the Maya world over a thousand years before the first European arrived.
 maker: Unknown Maya potter

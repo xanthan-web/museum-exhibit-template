@@ -5,7 +5,7 @@ author: Your Name
 date: 2026-01-01
 published: false
 thumbnail: images/your-picture.jpg
-image-alt: A short description of the picture, for people who cannot see it
+alt-text: A short description of the picture, for people who cannot see it
 image-credit: "Where the picture came from. [Museum name](https://link-to-the-record.example)."
 summary: One or two sentences saying what this object is and why it matters.
 maker: Name of the maker, or "Unknown"
@@ -15,6 +15,9 @@ year: 1200
 # region: pick one: Africa, Asia, Americas, Europe, Middle East
 region: Europe
 placename: City or region, Country
+# geo: puts the object on the map. Right-click the place in Google Maps and click the two numbers to copy them.
+# Put them in the line below and delete the # in front of it. Leave it as it is if nobody knows where the object is from.
+# geo: [35.0844, -106.6504]
 medium: What it is made of
 dimensions: Height about 00 cm
 collection: Museum or archive that holds it
@@ -28,7 +31,8 @@ tags:
   HOW THIS PAGE WORKS
   Everything between the two lines of dashes above is the "label" beside your
   object's picture. Fill in each line after the colon. Delete any line you do
-  not know, but keep `title`, `thumbnail`, and `summary`.
+  not know, but keep `title`, `author`, `thumbnail`, `alt-text`, `image-credit`,
+  `summary`, `year`, and `region`.
   `published: false` hides the page. Delete that line when you want to see the page on your preview site.
   Remove that line (or ask your instructor to) when you are finished.
 

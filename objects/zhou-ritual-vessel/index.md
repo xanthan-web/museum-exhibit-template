@@ -4,7 +4,7 @@ layout: object
 author: Your Name
 date: 2026-01-01
 thumbnail: images/zhou-ritual-vessel.jpg
-image-alt: Bronze vessel with two handles and a band of cast decoration around its bowl
+alt-text: Bronze vessel with two handles and a band of cast decoration around its bowl
 image-credit: "[The Metropolitan Museum of Art](https://www.metmuseum.org/), open access (CC0)."
 summary: A bronze bowl made to hold offerings of grain, cast for rituals that tied a family to its ancestors and to the king.
 maker: Unknown Zhou bronze foundry

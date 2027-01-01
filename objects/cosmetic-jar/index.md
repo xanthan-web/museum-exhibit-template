@@ -4,7 +4,7 @@ layout: object
 author: Your Name
 date: 2026-01-01
 thumbnail: images/cosmetic-jar-with-a-lid-2.jpeg
-image-alt: Small glass jar with a gilt mount and lid
+alt-text: Small glass jar with a gilt mount and lid
 image-credit: "[The Metropolitan Museum of Art](https://www.metmuseum.org/), open access."
 summary: A small lidded jar in costly materials, made for a substance that has not survived. It is evidence of a trade in things that leave no trace.
 maker: Unknown workshop

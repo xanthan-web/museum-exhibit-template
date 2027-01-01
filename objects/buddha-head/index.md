@@ -4,7 +4,7 @@ layout: object
 author: Your Name
 date: 2026-01-01
 thumbnail: images/buddha-head-front.jpg
-image-alt: Stucco head of the Buddha with wavy hair and downcast eyes, on a museum mount
+alt-text: Stucco head of the Buddha with wavy hair and downcast eyes, on a museum mount
 image-credit: "[The Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/38777), open access."
 summary: A stucco head in which a South Asian subject is carved with Greek sculptural habits, a single object holding two traditions at once.
 maker: Unknown Gandharan workshop

@@ -4,7 +4,7 @@ layout: object
 author: Your Name
 date: 2026-01-01
 thumbnail: images/roman-glass-flask.jpg
-image-alt: Small pale glass flask with a long neck and rounded body
+alt-text: Small pale glass flask with a long neck and rounded body
 image-credit: "[The Metropolitan Museum of Art](https://www.metmuseum.org/), open access (CC0)."
 summary: Blown glass made everyday storage light, cheap and see-through. This flask belongs to the first age when a bottle could be a throwaway object.
 maker: Unknown Roman-period glassworker

@@ -4,7 +4,7 @@ layout: object
 author: Your Name
 date: 2026-01-01
 thumbnail: images/scarab-of-queen-tiye.jpg
-image-alt: Carved stone scarab beetle with lines of hieroglyphs on its flat underside
+alt-text: Carved stone scarab beetle with lines of hieroglyphs on its flat underside
 image-credit: "[The Metropolitan Museum of Art](https://www.metmuseum.org/), open access (CC0)."
 summary: A palm-sized beetle carved with a news bulletin. Pharaoh Amenhotep III used scarabs to announce his marriage to Queen Tiye across the known world.
 maker: Unknown Egyptian workshop

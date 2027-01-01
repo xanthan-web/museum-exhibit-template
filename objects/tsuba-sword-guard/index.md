@@ -4,7 +4,7 @@ layout: object
 author: Your Name
 date: 2026-01-01
 thumbnail: images/tsuba-sword-guard.jpg
-image-alt: Round pierced metal sword guard with an inlaid design
+alt-text: Round pierced metal sword guard with an inlaid design
 image-credit: "[The Metropolitan Museum of Art](https://www.metmuseum.org/), open access (CC0)."
 summary: A palm-sized disc of metal that sits between a blade and a hand. In a peaceful age, the tsuba became a place for a samurai to show taste.
 maker: Unknown Japanese metalworker

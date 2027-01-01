@@ -4,7 +4,7 @@ layout: object
 author: Your Name
 date: 2026-01-01
 thumbnail: images/planispheric-astrolabe.jpg
-image-alt: Round brass astrolabe with an ornate pierced pointer and engraved scales
+alt-text: Round brass astrolabe with an ornate pierced pointer and engraved scales
 image-credit: "[The Metropolitan Museum of Art](https://www.metmuseum.org/), open access (CC0)."
 summary: A pocket model of the sky in brass. With it an astronomer could tell the time, find the direction of Mecca and predict where a star would rise.
 maker: Muhammad Zaman al-Munajjim al-Asturlabi

@@ -54,11 +54,12 @@ You will see a list of folders on the left. The two you care about are **`object
 | `author` | Your name | Yes |
 | `thumbnail` | The picture file, like `images/suitcase.jpg` | Yes |
 | `summary` | One or two sentences about the object | Yes |
-| `image-alt` | A description of the picture for people who cannot see it | Yes |
+| `alt-text` | A description of the picture for people who cannot see it | Yes |
 | `image-credit` | Where the picture came from | Yes |
 | `maker`, `object-date`, `placename`, `medium`, `dimensions`, `collection`, `accession` | Facts for the label. Delete a line if you do not know it. | No |
 | `year` | One number that places your object on the timeline. Use a minus sign for BCE (`-500`). | Yes |
 | `region` | Africa, Asia, Americas, Europe or Middle East. Used by the filters. | Yes |
+| `geo` | Two numbers that put your object on the map, like `[38.1026, 46.3646]`. Right-click the place in [Google Maps](https://maps.google.com) and click the numbers to copy them. Without this line, your object is not on the map. Leave it out if nobody knows where the object is from. | No |
 | `tags` | One to three themes. Reuse tags other students have used, so the Tags page can group your work with theirs. | No |
 | `published` | `false` hides your page. Delete the line when you are done. | No |
 

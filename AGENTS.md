@@ -158,8 +158,8 @@ it picks up changes to this file.
   `images/glazed-bowl.jpg`. Images for the rest of the site go in `assets/images/`.
 - A path from the root of the site starts with a slash:
   `/assets/images/photo.jpg`. Never `../assets/...`.
-- Every image gets alt text that describes it (`alt-text` on the figure
-  components, `image-alt` in an object's front matter). A caption is the fallback.
+- Every image gets alt text that describes it (`alt-text`, both on the
+  figure components and in an object's front matter). A caption is the fallback.
 - Photographs straight from a phone or camera are several megabytes each.
   Resize anything meant for the web to a longest edge of about 1600px. The
   owner can do this without a command line from **Actions → Optimize Images**
